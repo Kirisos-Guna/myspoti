@@ -12,6 +12,8 @@ No ads added by the app, no tracking, nothing sent to the developer. A free Spot
   <a href="https://github.com/Kirisos-Guna/myspoti/releases/latest"><b>⬇ Download the latest release</b></a>
 </p>
 
+> **Self-hosted Gitea:** Myspoti's main home is [kirisos-git.centralindia.cloudapp.azure.com/Kirisos/myspoti](https://kirisos-git.centralindia.cloudapp.azure.com/Kirisos/myspoti). The newest code, [releases](https://kirisos-git.centralindia.cloudapp.azure.com/Kirisos/myspoti/releases/latest) and [issues](https://kirisos-git.centralindia.cloudapp.azure.com/Kirisos/myspoti/issues) are there first; this GitHub copy can lag behind.
+
 > Myspoti is a fork of [Myspoti / Orpheon](https://github.com/kota-zo/myspoti) by kota-zo and its contributors, released under GPL-3.0. See [Credits](#credits).
 
 ---
